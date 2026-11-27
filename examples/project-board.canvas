@@ -1,0 +1,69 @@
+{
+  "nodes": [
+    {
+      "id": "title",
+      "type": "text",
+      "x": 40,
+      "y": 40,
+      "width": 420,
+      "height": 90,
+      "text": "# Project Board\nA sample JSON Canvas document.",
+      "color": "6"
+    },
+    {
+      "id": "todo",
+      "type": "text",
+      "x": 40,
+      "y": 200,
+      "width": 240,
+      "height": 160,
+      "text": "## To Do\n- Write docs\n- Add tests\n- Ship v1.0.0",
+      "color": "1"
+    },
+    {
+      "id": "doing",
+      "type": "text",
+      "x": 340,
+      "y": 200,
+      "width": 240,
+      "height": 160,
+      "text": "## In Progress\n- Review API design",
+      "color": "2"
+    },
+    {
+      "id": "done",
+      "type": "text",
+      "x": 640,
+      "y": 200,
+      "width": 240,
+      "height": 160,
+      "text": "## Done\n- Parse spec 1.0",
+      "color": "4"
+    },
+    {
+      "id": "speclink",
+      "type": "link",
+      "x": 640,
+      "y": 420,
+      "width": 240,
+      "height": 70,
+      "url": "https://jsoncanvas.org/spec/1.0/",
+      "label": "JSON Canvas Spec 1.0"
+    },
+    {
+      "id": "readme",
+      "type": "file",
+      "x": 340,
+      "y": 420,
+      "width": 240,
+      "height": 70,
+      "file": "README.md"
+    }
+  ],
+  "edges": [
+    {"id": "e1", "fromNode": "todo", "fromSide": "right", "toNode": "doing", "toSide": "left", "toEnd": "arrow"},
+    {"id": "e2", "fromNode": "doing", "fromSide": "right", "toNode": "done", "toSide": "left", "toEnd": "arrow"},
+    {"id": "e3", "fromNode": "done", "fromSide": "bottom", "toNode": "speclink", "toSide": "top", "label": "reference"},
+    {"id": "e4", "fromNode": "doing", "fromSide": "bottom", "toNode": "readme", "toSide": "top"}
+  ]
+}
